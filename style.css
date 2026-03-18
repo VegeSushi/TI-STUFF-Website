@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+body {
+    background-color: #2c2c2c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Calculator body */
+.calculator {
+    background: #444;
+    padding: 30px; /* 20 → 30 */
+    border-radius: 30px; /* 20 → 30 */
+    box-shadow: inset 0 0 15px #222, 0 15px 45px rgba(0,0,0,0.5);
+}
+
+/* Screen */
+.screen {
+    background: #e6e6e6;
+    color: #000;
+    padding: 22px; /* 15 → 22 */
+    width: 480px; /* 320 → 480 */
+    height: 630px; /* 420 → 630 */
+    overflow-y: auto;
+    border-radius: 12px; /* 8 → 12 */
+    box-shadow: inset 0 0 15px #999;
+    font-family: 'VT323', monospace;
+    font-size: 27px; /* 18 → 27 */
+}
+
+/* Dropdown */
+select {
+    width: 100%;
+    padding: 8px; /* 5 → 8 */
+    background: #e6e6e6;
+    color: #000;
+    border: 1.5px solid #000;
+    font-family: 'VT323', monospace;
+    font-size: 24px; /* 16 → 24 */
+}
+
+/* Title */
+h2 {
+    font-size: 27px; /* 18 → 27 */
+    margin: 15px 0;
+    font-weight: normal;
+}
+
+/* Image */
+img {
+    width: 100%;
+    border: 1.5px solid #000;
+    margin-bottom: 15px;
+    filter: grayscale(100%);
+}
+
+/* Code container */
+.code {
+    background: #f2f2f2;
+    padding: 15px;
+    border: 1.5px solid #000;
+    line-height: 1.4;
+    white-space: normal;
+}
+
+#download {
+    display: block;
+    margin-top: 10px;
+    padding: 5px;
+    text-align: center;
+    border: 1px solid #000;
+    text-decoration: none;
+    color: #000;
+    background: #e6e6e6;
+    font-family: 'VT323', monospace;
+}
+
+#download:hover {
+    background: #ccc;
+}
